@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lilian Vanessa Palomo Galvez</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Rajdhani:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    
+    @keyframes pulse-glow {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+    @keyframes trace {
+      0% { stroke-dashoffset: 1000; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in { animation: fadeInUp 0.8s ease forwards; opacity: 0; }
+    .delay-1 { animation-delay: 0.2s; }
+    .delay-2 { animation-delay: 0.4s; }
+    .delay-3 { animation-delay: 0.6s; }
+    .delay-4 { animation-delay: 0.8s; }
+    
+    .circuit-bg {
+      background-image: 
+        radial-gradient(circle at 20% 50%, rgba(0, 255, 136, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(0, 200, 255, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 50% 80%, rgba(157, 0, 255, 0.05) 0%, transparent 50%);
+    }
+    
+    .card-glow {
+      border: 1px solid rgba(0, 255, 136, 0.2);
+      transition: all 0.3s ease;
+    }
+    .card-glow:hover {
+      border-color: rgba(0, 255, 136, 0.5);
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.1), inset 0 0 20px rgba(0, 255, 136, 0.02);
+    }
+    
+    .node {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: #00ff88;
+      animation: pulse-glow 2s infinite;
+      position: absolute;
+    }
+    
+    .section-title {
+      font-family: 'Orbitron', monospace;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0;
+      width: 100%; height: 2px;
+      background: linear-gradient(90deg, #00ff88, transparent);
+    }
+    
+    .skill-tag {
+      background: rgba(0, 255, 136, 0.08);
+      border: 1px solid rgba(0, 255, 136, 0.3);
+      transition: all 0.3s;
+    }
+    .skill-tag:hover {
+      background: rgba(0, 255, 136, 0.15);
+      transform: scale(1.05);
+      box-shadow: 0 0 12px rgba(0, 255, 136, 0.2);
+    }
+    
+    .timeline-line {
+      width: 2px;
+      background: linear-gradient(180deg, #00ff88, #00c8ff, #9d00ff);
+    }
+    .timeline-dot {
+      width: 14px; height: 14px; border-radius: 50%;
+      background: #0a0f1a;
+      border: 2px solid #00ff88;
+      box-shadow: 0 0 8px rgba(0, 255, 136, 0.5);
+    }
+    
+    nav a { transition: color 0.3s; }
+    nav a:hover { color: #00ff88 !important; }
+
+    .scroll-wrapper { height: 100%; overflow-y: auto; overflow-x: hidden; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-[#0a0f1a] text-gray-200" style="font-family: 'Rajdhani', sans-serif;">
+  <div class="scroll-wrapper circuit-bg"><!-- Circuit decoration SVG -->
+   <svg class="fixed top-0 left-0 w-full h-full pointer-events-none opacity-20" style="z-index:0"><line x1="0" y1="100" x2="300" y2="100" stroke="#00ff88" stroke-width="0.5" stroke-dasharray="5,10" /> <line x1="300" y1="100" x2="300" y2="300" stroke="#00ff88" stroke-width="0.5" stroke-dasharray="5,10" /> <line x1="100%" y1="200" x2="70%" y2="200" stroke="#00c8ff" stroke-width="0.5" stroke-dasharray="5,10" /> <line x1="70%" y1="200" x2="70%" y2="400" stroke="#00c8ff" stroke-width="0.5" stroke-dasharray="5,10" /> <circle cx="300" cy="100" r="4" fill="#00ff88" opacity="0.6" /> <circle cx="300" cy="300" r="4" fill="#00ff88" opacity="0.6" /> <circle cx="70%" cy="200" r="4" fill="#00c8ff" opacity="0.6" />
+   </svg><!-- Navigation -->
+   <nav class="sticky top-0 z-50 bg-[#0a0f1a]/90 backdrop-blur-md border-b border-[#00ff88]/10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between"><span class="text-[#00ff88] font-bold text-lg" style="font-family:'Orbitron',monospace;">LP</span>
+     <div class="flex gap-4 text-sm text-gray-400 flex-wrap"><a href="#about">Sobre mí</a> <a href="#skills">Habilidades</a> <a href="#education">Educación</a> <a href="#courses">Cursos</a> <a href="#contact">Contacto</a>
+     </div>
+    </div>
+   </nav><!-- Hero -->
+   <header id="hero" class="relative z-10 max-w-6xl mx-auto px-4 pt-20 pb-16 text-center">
+    <div class="animate-fade-in">
+     <div class="w-28 h-28 mx-auto mb-6 rounded-full border-2 border-[#00ff88] flex items-center justify-center bg-[#0a0f1a] shadow-[0_0_30px_rgba(0,255,136,0.2)]" style="animation: float 4s ease-in-out infinite;"><i data-lucide="cpu" class="w-12 h-12 text-[#00ff88]"></i>
+     </div>
+     <h1 id="hero-name" class="text-4xl md:text-5xl font-black text-white mb-3" style="font-family:'Orbitron',monospace;">Lilian Vanessa<br>
+      Palomo Galvez</h1>
+     <p id="hero-subtitle" class="text-lg text-[#00c8ff] font-medium tracking-wider uppercase">Estudiante de Ingeniería Electrónica</p>
+     <p class="text-gray-500 mt-2 text-sm">Universidad Mariano Gálvez de Guatemala</p>
+    </div>
+   </header><!-- About -->
+   <section id="about" class="relative z-10 max-w-4xl mx-auto px-4 pb-16 animate-fade-in delay-1">
+    <h2 class="section-title text-2xl font-bold text-white mb-6">Sobre Mí</h2>
+    <div class="card-glow rounded-xl p-6 bg-[#111827]/60 backdrop-blur">
+     <p class="text-gray-300 leading-relaxed text-base">Soy estudiante de séptimo semestre de Ingeniería Electrónica en la Facultad de Ingeniería, Matemáticas y Ciencias Físicas de la Universidad Mariano Gálvez de Guatemala, con interés en automatización, programación, redes y tecnologías aplicadas. Con conocimientos en modelado y simulación mediante MATLAB, programación en Python, fundamentos de Machine Learning, redes y ciberseguridad. Orientada al desarrollo de soluciones tecnológicas, análisis de sistemas y aprendizaje continuo, con capacidad analítica y adaptación a entornos tecnológicos y de innovación.</p>
+    </div>
+   </section><!-- Skills -->
+   <section id="skills" class="relative z-10 max-w-4xl mx-auto px-4 pb-16 animate-fade-in delay-2">
+    <h2 class="section-title text-2xl font-bold text-white mb-6">Habilidades</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+     <div class="card-glow rounded-xl p-5 bg-[#111827]/60">
+      <div class="flex items-center gap-3 mb-2"><i data-lucide="shield" class="w-5 h-5 text-[#00ff88]"></i>
+       <h3 class="font-semibold text-white">Ciberseguridad Industrial</h3>
+      </div>
+      <p class="text-sm text-gray-400">ICS/SCADA - Gestión de riesgos, segmentación de redes OT, monitoreo de amenazas y estándares de seguridad industrial.</p>
+     </div>
+     <div class="card-glow rounded-xl p-5 bg-[#111827]/60">
+      <div class="flex items-center gap-3 mb-2"><i data-lucide="code" class="w-5 h-5 text-[#00c8ff]"></i>
+       <h3 class="font-semibold text-white">Programación</h3>
+      </div>
+      <p class="text-sm text-gray-400">Python, Java, MATLAB, Processing, Arduino</p>
+     </div>
+     <div class="card-glow rounded-xl p-5 bg-[#111827]/60">
+      <div class="flex items-center gap-3 mb-2"><i data-lucide="zap" class="w-5 h-5 text-[#ffd700]"></i>
+       <h3 class="font-semibold text-white">Electrónica</h3>
+      </div>
+      <p class="text-sm text-gray-400">Conocimientos teóricos en electrónica, circuitos eléctricos y sistemas.</p>
+     </div>
+     <div class="card-glow rounded-xl p-5 bg-[#111827]/60">
+      <div class="flex items-center gap-3 mb-2"><i data-lucide="layout" class="w-5 h-5 text-[#9d00ff]"></i>
+       <h3 class="font-semibold text-white">Gestión de Proyectos</h3>
+      </div>
+      <p class="text-sm text-gray-400">Scrum y Kanban para Gestión de Proyectos Ágiles</p>
+     </div>
+     <div class="card-glow rounded-xl p-5 bg-[#111827]/60">
+      <div class="flex items-center gap-3 mb-2"><i data-lucide="file-spreadsheet" class="w-5 h-5 text-[#00c8ff]"></i>
+       <h3 class="font-semibold text-white">Ofimática</h3>
+      </div>
+      <p class="text-sm text-gray-400">Excel, PowerPoint y herramientas de productividad.</p>
+     </div>
+     <div class="card-glow rounded-xl p-5 bg-[#111827]/60">
+      <div class="flex items-center gap-3 mb-2"><i data-lucide="globe" class="w-5 h-5 text-[#00ff88]"></i>
+       <h3 class="font-semibold text-white">Inglés</h3>
+      </div>
+      <p class="text-sm text-gray-400">Nivel de inglés para entornos técnicos y profesionales.</p>
+     </div>
+    </div>
+   </section><!-- Education Timeline -->
+   <section id="education" class="relative z-10 max-w-4xl mx-auto px-4 pb-16 animate-fade-in delay-3">
+    <h2 class="section-title text-2xl font-bold text-white mb-8">Historial Educativo</h2>
+    <div class="relative pl-8">
+     <div class="timeline-line absolute left-[6px] top-0 bottom-0"></div>
+     <div class="relative mb-8">
+      <div class="timeline-dot absolute -left-[22px] top-1"></div>
+      <div class="card-glow rounded-lg p-4 bg-[#111827]/60"><span class="text-xs text-[#00ff88] font-semibold uppercase tracking-wider">2023 - Actualidad</span>
+       <h3 class="text-white font-semibold mt-1">Licenciatura en Ingeniería Electrónica</h3>
+       <p class="text-sm text-gray-400">Universidad Mariano Gálvez de Guatemala</p>
+      </div>
+     </div>
+     <div class="relative mb-8">
+      <div class="timeline-dot absolute -left-[22px] top-1"></div>
+      <div class="card-glow rounded-lg p-4 bg-[#111827]/60"><span class="text-xs text-[#00c8ff] font-semibold uppercase tracking-wider">2022 - 2023</span>
+       <h3 class="text-white font-semibold mt-1">PEM en Pedagogía y Técnico en Administración Educativa</h3>
+       <p class="text-sm text-gray-400">Universidad de San Carlos de Guatemala</p>
+      </div>
+     </div>
+     <div class="relative mb-8">
+      <div class="timeline-dot absolute -left-[22px] top-1"></div>
+      <div class="card-glow rounded-lg p-4 bg-[#111827]/60"><span class="text-xs text-[#9d00ff] font-semibold uppercase tracking-wider">2015 - 2017</span>
+       <h3 class="text-white font-semibold mt-1">Magisterio en Educación Infantil Bilingüe Intercultural</h3>
+       <p class="text-sm text-gray-400">Colegio "Nuestra Señora de los Ángeles" (Santa Elisa)</p>
+      </div>
+     </div>
+     <div class="relative">
+      <div class="timeline-dot absolute -left-[22px] top-1"></div>
+      <div class="card-glow rounded-lg p-4 bg-[#111827]/60"><span class="text-xs text-[#ffd700] font-semibold uppercase tracking-wider">2012</span>
+       <h3 class="text-white font-semibold mt-1">Curso de Mecanografía Libre</h3>
+       <p class="text-sm text-gray-400">Academia Técnica Comercial Prof. Rufino Alvarado Mendoza</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Courses -->
+   <section id="courses" class="relative z-10 max-w-4xl mx-auto px-4 pb-16 animate-fade-in delay-4">
+    <h2 class="section-title text-2xl font-bold text-white mb-6">Cursos Extracurriculares</h2>
+    <div class="flex flex-wrap gap-3"><span class="skill-tag rounded-full px-4 py-2 text-sm text-[#00ff88]">DataCamp - Intro a Python</span> <span class="skill-tag rounded-full px-4 py-2 text-sm text-[#00c8ff]">Codecademy - Intro a Java</span> <span class="skill-tag rounded-full px-4 py-2 text-sm text-[#9d00ff]">Sololearn - Intro a Java</span> <span class="skill-tag rounded-full px-4 py-2 text-sm text-[#ffd700]">edX - Circuitos Eléctricos</span> <span class="skill-tag rounded-full px-4 py-2 text-sm text-[#00ff88]">Escuela Técnica USAC - Actualización (2026)</span> <span class="skill-tag rounded-full px-4 py-2 text-sm text-[#00c8ff]">Conferencias - Humanidades USAC (2026)</span>
+    </div>
+   </section><!-- Contact -->
+   <section id="contact" class="relative z-10 max-w-4xl mx-auto px-4 pb-16">
+    <h2 class="section-title text-2xl font-bold text-white mb-6">Contacto</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+     <div class="card-glow rounded-xl p-5 bg-[#111827]/60">
+      <h3 class="text-white font-semibold mb-4 flex items-center gap-2"><i data-lucide="user" class="w-4 h-4 text-[#00ff88]"></i> Información Personal</h3>
+      <div class="space-y-3 text-sm">
+       <div class="flex items-center gap-2 text-gray-300">
+        <i data-lucide="phone" class="w-4 h-4 text-[#00c8ff]"></i> +502 4935-6791
+       </div>
+       <div class="flex items-center gap-2 text-gray-300">
+        <i data-lucide="phone" class="w-4 h-4 text-[#00c8ff]"></i> +502 3961-5353
+       </div>
+       <div class="flex items-center gap-2 text-gray-300">
+        <i data-lucide="mail" class="w-4 h-4 text-[#00c8ff]"></i> lilianpalomo98@gmail.com
+       </div>
+       <div class="flex items-center gap-2 text-gray-300">
+        <i data-lucide="map-pin" class="w-4 h-4 text-[#00c8ff]"></i> Ribera del Río, zona 13, San Miguel Petapa, Guatemala
+       </div>
+      </div>
+     </div>
+     <div class="card-glow rounded-xl p-5 bg-[#111827]/60">
+      <h3 class="text-white font-semibold mb-4 flex items-center gap-2"><i data-lucide="users" class="w-4 h-4 text-[#00ff88]"></i> Referencias Personales</h3>
+      <div class="space-y-3 text-sm">
+       <div>
+        <p class="text-gray-300 font-medium">Gladys Eugenia Palomo Cobar</p>
+        <p class="text-gray-500 flex items-center gap-1"><i data-lucide="phone" class="w-3 h-3"></i> 3353-2179</p>
+       </div>
+       <div>
+        <p class="text-gray-300 font-medium">Cinthia Vanessa Galvez Domínguez</p>
+        <p class="text-gray-500 flex items-center gap-1"><i data-lucide="phone" class="w-3 h-3"></i> 5990-4549</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="relative z-10 text-center py-8 border-t border-[#00ff88]/10">
+    <p class="text-gray-600 text-sm" style="font-family:'Orbitron',monospace;">© 2025 Lilian Vanessa Palomo Galvez</p>
+   </footer>
+  </div>
+  <script>
+    lucide.createIcons();
+
+    const defaultConfig = {
+      site_title: 'Lilian Vanessa Palomo Galvez',
+      subtitle: 'Estudiante de Ingeniería Electrónica',
+      background_color: '#0a0f1a',
+      surface_color: '#111827',
+      text_color: '#e5e7eb',
+      primary_action: '#00ff88',
+      secondary_action: '#00c8ff',
+      font_family: 'Rajdhani',
+      font_size: 16
+    };
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => {
+        const c = { ...defaultConfig, ...config };
+        document.getElementById('hero-name').textContent = c.site_title;
+        document.getElementById('hero-subtitle').textContent = c.subtitle;
+        
+        document.body.style.backgroundColor = c.background_color;
+        document.body.style.color = c.text_color;
+        document.body.style.fontFamily = `${c.font_family}, Rajdhani, sans-serif`;
+        document.body.style.fontSize = `${c.font_size}px`;
+
+        document.querySelectorAll('.card-glow').forEach(el => {
+          el.style.backgroundColor = c.surface_color + '99';
+          el.style.borderColor = c.primary_action + '33';
+        });
+        document.querySelectorAll('.section-title').forEach(el => {
+          el.style.fontFamily = `Orbitron, ${c.font_family}, monospace`;
+        });
+        document.querySelectorAll('.skill-tag').forEach(el => {
+          el.style.borderColor = c.primary_action + '4d';
+        });
+      },
+      mapToCapabilities: (config) => {
+        const c = { ...defaultConfig, ...config };
+        return {
+          recolorables: [
+            { get: () => c.background_color, set: (v) => { c.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+            { get: () => c.surface_color, set: (v) => { c.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+            { get: () => c.text_color, set: (v) => { c.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+            { get: () => c.primary_action, set: (v) => { c.primary_action = v; window.elementSdk.setConfig({ primary_action: v }); } },
+            { get: () => c.secondary_action, set: (v) => { c.secondary_action = v; window.elementSdk.setConfig({ secondary_action: v }); } }
+          ],
+          borderables: [],
+          fontEditable: { get: () => c.font_family, set: (v) => { c.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+          fontSizeable: { get: () => c.font_size, set: (v) => { c.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+        };
+      },
+      mapToEditPanelValues: (config) => {
+        const c = { ...defaultConfig, ...config };
+        return new Map([
+          ['site_title', c.site_title],
+          ['subtitle', c.subtitle]
+        ]);
+      }
+    });
+
+    // Intersection Observer for scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.animationPlayState = 'running';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.animate-fade-in').forEach(el => {
+      el.style.animationPlayState = 'paused';
+      observer.observe(el);
+    });
+    // First section plays immediately
+    document.querySelector('.animate-fade-in').style.animationPlayState = 'running';
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f89387433eea0df',t:'MTc3ODI1MTIzNi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
